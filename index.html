@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Senjata Tradisional Indonesia</title>
+    <meta
+      name="description"
+      content="Website home page dan about tentang senjata tradisional Indonesia dengan 10 tombol pilihan senjata."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <div class="hero-overlay">
+        <nav class="navbar">
+          <a href="#home" class="brand">Warisan Nusantara</a>
+          <div class="nav-links">
+            <a href="#home">Beranda</a>
+            <a href="#about">Tentang</a>
+            <a href="#weapons">Senjata</a>
+          </div>
+        </nav>
+
+        <section class="hero-content">
+          <div class="hero-text">
+            <p class="eyebrow">Jejak Budaya & Kekuatan</p>
+            <h1>Senjata Tradisional Indonesia</h1>
+            <p>
+              Dari ujung keris hingga gagahnya mandau, setiap senjata
+              menyimpan kisah, simbol, dan identitas masyarakat Nusantara.
+            </p>
+            <a href="#weapons" class="cta">Lihat Koleksi Senjata</a>
+          </div>
+
+          <div class="hero-card">
+            <h2>Kenapa perlu dikenali?</h2>
+            <ul>
+              <li>Melestarikan warisan leluhur</li>
+              <li>Memahami makna budaya tiap daerah</li>
+              <li>Menjaga nilai sejarah Indonesia</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main>
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">Tentang</p>
+          <h2>Keindahan dan Makna di Balik Senjata Tradisional</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card">
+            <h3>Warisan Sejarah</h3>
+            <p>
+              Senjata tradisional Indonesia bukan sekadar alat pertahanan,
+              tetapi juga simbol status, kepercayaan, dan seni budaya.
+            </p>
+          </article>
+          <article class="about-card">
+            <h3>Keanekaragaman Daerah</h3>
+            <p>
+              Setiap daerah memiliki karakter bentuk dan fungsi yang berbeda,
+              mencerminkan kearifan lokal yang unik.
+            </p>
+          </article>
+          <article class="about-card">
+            <h3>Nilai Nasional</h3>
+            <p>
+              Memahami senjata tradisional membantu kita menghargai sejarah
+              dan memperkuat rasa cinta terhadap budaya Indonesia.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section weapons" id="weapons">
+        <div class="section-heading">
+          <p class="eyebrow">Koleksi</p>
+          <h2>10 Senjata Tradisional yang Bisa Anda Jelajahi</h2>
+          <p class="section-copy">
+            Ketuk tombol berikut untuk membuka informasi lebih lanjut mengenai
+            masing-masing senjata.
+          </p>
+        </div>
+
+        <div class="weapon-grid">
+          <a class="weapon-btn" href="https://asblr.com/idQUHaB" target="_blank" rel="noopener noreferrer">Tulup</a>
+          <a class="weapon-btn" href="https://asblr.com/eGi2XGt" target="_blank" rel="noopener noreferrer">Kabeala</a>
+          <a class="weapon-btn" href="https://asblr.com/gYyOctD" target="_blank" rel="noopener noreferrer">Kerambit</a>
+          <a class="weapon-btn" href="https://asblr.com/jt8UCuL" target="_blank" rel="noopener noreferrer">Badik</a>
+          <a class="weapon-btn" href="https://asblr.com/nFzymY9" target="_blank" rel="noopener noreferrer">Keris Bali</a>
+          <a class="weapon-btn" href="https://asblr.com/caFtDVd" target="_blank" rel="noopener noreferrer">Piso</a>
+          <a class="weapon-btn" href="https://asblr.com/fIAWL0G" target="_blank" rel="noopener noreferrer">Kapak Batu</a>
+          <a class="weapon-btn" href="https://asblr.com/qNeOWE0" target="_blank" rel="noopener noreferrer">Mandau</a>
+          <a class="weapon-btn" href="https://asblr.com/ed62KP1" target="_blank" rel="noopener noreferrer">Keris Jawa</a>
+          <a class="weapon-btn" href="https://asblr.com/hYuOYBm" target="_blank" rel="noopener noreferrer">Golok</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Warisan Nusantara — Menjaga Jejak Budaya Indonesia</p>
+    </footer>
+
+    <div class="audio-player">
+      <audio id="background-audio" controls autoplay loop preload="metadata">
+        <source src="lyrium-2025-ki-instrumental-classic-337436.mp3" type="audio/mpeg" />
+        Browser Anda tidak mendukung elemen audio.
+      </audio>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var audio = document.getElementById('background-audio');
+        if (audio) {
+          var playPromise = audio.play();
+          if (playPromise !== undefined) {
+            playPromise.catch(function () {
+              // Autoplay diblokir; pengguna dapat klik tombol play.
+            });
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
